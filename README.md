@@ -1,0 +1,1 @@
+ a VERY simple brainfuck interpreter written in rust. When I say this is simple I mean it, it is essentially just 8 if statements. In order to use it, compile the program and run it with the file you want to interpret as the first program argument.
